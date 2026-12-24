@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1814,50:2a2620,100:1a1814&height=200&section=header&text=Naveen%20A&fontSize=56&fontColor=ede8dc&fontAlignY=46&fontAlign=50&desc=Physical%20Design%20Engineer%20%E2%80%94%20RTL-to-GDSII%20%C2%B7%20DFT%20%C2%B7%20STA&descSize=16&descAlignY=68&descColor=c9c0ae&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a1628,60:112244,100:0d1117&height=200&section=header&text=Naveen%20A&fontSize=56&fontColor=f5c842&fontAlignY=48&fontAlign=50&desc=Physical%20Design%20Engineer%20%E2%80%94%20RTL-to-GDSII%20%C2%B7%20DFT%20%C2%B7%20STA&descSize=16&descAlignY=68&descColor=b0c8e8&animation=fadeIn" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2800&pause=900&color=EDE8DC&center=true&vCenter=true&width=600&lines=2%C3%97+SCL+Mohali+0.8+%C2%B5m+Tapeout+Submissions;Ongoing+180+nm+ASIC+Accelerator+(Target%3A+31+Jan+2027);RTL-to-GDSII+%7C+Timing+Closure+%7C+Scan+DFT+%26+ATPG;Synopsys+Fusion+Compiler+%7C+Cadence+Innovus+%7C+Siemens+Tessent;Samsung+Fellow+%E2%80%93+ISWDP+Grade+II+(SSIR+%C3%97+IISc))](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2800&pause=900&color=F5C842&center=true&vCenter=true&width=600&lines=2%C3%97+SCL+Mohali+0.8+%C2%B5m+Tapeout+Submissions;Ongoing+180+nm+ASIC+Accelerator+(Target%3A+31+Jan+2027);RTL-to-GDSII+%7C+Timing+Closure+%7C+Scan+DFT+%26+ATPG;Synopsys+Fusion+Compiler+%7C+Cadence+Innovus+%7C+Siemens+Tessent;Samsung+Fellow+%E2%80%93+ISWDP+Grade+II+(SSIR+%C3%97+IISc))](https://git.io/typing-svg)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1a1814?style=for-the-badge&logo=googlechrome&logoColor=ede8dc)](https://navnofficial.github.io/Portfolio/)
-[![Resume](https://img.shields.io/badge/Resume-3d3830?style=for-the-badge&logo=readthedocs&logoColor=ede8dc)](Navn@Resume.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0a1628?style=for-the-badge&logo=googlechrome&logoColor=f5c842)](https://navnofficial.github.io/Portfolio/)
+[![Resume](https://img.shields.io/badge/Resume-112244?style=for-the-badge&logo=readthedocs&logoColor=f5c842)](Navn@Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navnofficial)
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=ede8dc)](https://github.com/Navnofficial)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=f5c842)](https://github.com/Navnofficial)
 [![Gmail](https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:navnofficial@gmail.com)
 
 </div>
@@ -224,6 +224,6 @@ Microprocessor &amp; Microcontroller — NPTEL
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1814,50:2a2620,100:1a1814&height=120&section=footer&text=Open%20to%20Physical%20Design%20%26%20DFT%20Opportunities&fontSize=17&fontColor=ede8dc&fontAlignY=52&desc=navnofficial%40gmail.com%20%7C%20navnofficial.github.io%2FPortfolio&descSize=12&descColor=c9c0ae&descAlignY=74" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a1628,60:112244,100:0d1117&height=120&section=footer&text=Open%20to%20Physical%20Design%20%26%20DFT%20Opportunities&fontSize=18&fontColor=f5c842&fontAlignY=55&desc=navnofficial%40gmail.com%20%7C%20navnofficial.github.io%2FPortfolio&descSize=12&descColor=7a9bbf&descAlignY=75" />
 
 </div>
